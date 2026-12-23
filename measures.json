@@ -1,0 +1,1178 @@
+[
+  {
+    "industry": "Manufacturing",
+    "role": "board",
+    "kpi": "Operating margin",
+    "definition": "Operating profit ÷ revenue × 100. Rises when the plant ships the output or consumes the cheaper material. (Monthly · GL)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/board.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "board",
+    "kpi": "Revenue growth",
+    "definition": "(Revenue current ÷ revenue comparable prior period − 1) × 100. Rises when additional orders reach customers at the agreed price. (Monthly · GL)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/board.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "board",
+    "kpi": "Free cash flow",
+    "definition": "Operating cash flow − cash capital expenditure. Rises during the stock drawdown while complete deliveries hold. (Monthly · GL, Treasury)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/board.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cco",
+    "kpi": "Sales win rate",
+    "definition": "Won bids ÷ all won and lost bids × 100. ↑ 5–9% against the starting win rate while gross margin holds. (Monthly · CRM)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cco",
+    "kpi": "Revenue growth",
+    "definition": "(Revenue current ÷ revenue comparable prior period − 1) × 100. Rises when additional orders reach customers at the agreed price. (Monthly · GL)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cco",
+    "kpi": "Qualified pipeline coverage",
+    "definition": "Qualified open pipeline due in period ÷ remaining bookings target. Prerequisite. Date and qualify drawing requests before comparing wins. (Weekly · CRM)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cco",
+    "kpi": "Quote turnaround",
+    "definition": "Median time from drawing request to submitted quote. Falls for similar drawings at the required price floor. (Weekly · CRM, quoting log)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cfo",
+    "kpi": "Manufacturing cost per good unit",
+    "definition": "Allocated manufacturing costs ÷ good equivalent units. Falls as invoices and good output confirm lower input cost. (Monthly · Cost ledger, MES)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cfo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cfo",
+    "kpi": "Operating working capital",
+    "definition": "Operating current assets minus operating current liabilities. Falls when purchases slow and supplier terms hold. (Monthly · GL, AR, AP)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cfo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cfo",
+    "kpi": "Expense budget variance",
+    "definition": "(Actual expense − budget expense) ÷ budget expense × 100. Falls when comparable accepted packs consume fewer paid hours against the same budget. (Monthly · GL, FP&A)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cfo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cfo",
+    "kpi": "Gross margin",
+    "definition": "(Revenue − cost of sales) ÷ revenue × 100. Guardrail for quotes. Additional shipments retain the agreed gross margin. (Monthly · GL)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cfo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "coo",
+    "kpi": "Overall equipment effectiveness",
+    "definition": "Availability × performance × quality × 100, with each factor expressed as a fraction. Rises when recovered machine time produces conforming units. (Daily · MES, SCADA)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/coo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "coo",
+    "kpi": "Good throughput",
+    "definition": "Conforming output ÷ elapsed production hours. Rises when the constrained line ships more units per production hour. (Daily · MES)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/coo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "coo",
+    "kpi": "OEE availability",
+    "definition": "Run time ÷ planned production time × 100. Rises as the line loses fewer hours to faults and transitions. (Shift · MES, historian)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/coo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cpo",
+    "kpi": "Purchase price variance",
+    "definition": "Sum of (paid price minus standard price) × purchased quantity across items. Falls when buyers pay less for matched grades after freight and rebates. (Monthly · ERP, procurement)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cpo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cpo",
+    "kpi": "Supplier OTIF",
+    "definition": "Purchase orders due received complete and on time ÷ purchase orders due × 100. Prerequisite. Measure late and partial deliveries before changing buffers or selecting a supplier. (Weekly · ERP, WMS)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cpo.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "csco",
+    "kpi": "Days inventory outstanding",
+    "definition": "Average inventory ÷ cost of sales × days in period. ↓ 5–10% against the previous year at the same mix, with delivery promises intact. (Monthly · ERP, GL)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/csco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "csco",
+    "kpi": "On-time in-full delivery",
+    "definition": "Orders due delivered by commitment and in full ÷ orders due × 100. Guardrail. Customers receive the full quantity by the original commitment. (Daily · ERP, WMS, TMS)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/csco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "csco",
+    "kpi": "Supplier defect rate",
+    "definition": "Rejected incoming units ÷ received units × 1,000,000. Guardrail for sourcing. Keep rejected units per million receipts level or lower. (Weekly · QMS, procurement)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/csco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "csco",
+    "kpi": "Inventory record accuracy",
+    "definition": "Counted part and location records within tolerance ÷ all records checked × 100. Prerequisite. Resolve bin differences before reducing the affected buffer. (Daily · WMS)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/csco.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cto",
+    "kpi": "Time to market",
+    "definition": "Median days from approved concept gate to commercial launch. Falls when a customer accepts a change sooner on the launch critical path. (Quarterly · PLM, PPM)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cto.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cto",
+    "kpi": "Change-pack lead time",
+    "definition": "Median days from change request to customer acceptance. Falls at the same pack complexity while submission quality holds. (Monthly · PLM, customer approvals)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cto.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "cto",
+    "kpi": "paid hours per change",
+    "definition": "Paid overtime and contractor hours ÷ accepted changes of comparable scope. ↓ 8–16% for comparable accepted changes with stable rejection rates. (Monthly · PLM, time sheets, invoices)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/cto.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "quality",
+    "kpi": "Cost of poor quality",
+    "definition": "Cost of internal and external failures, counting each scrap or rework event once. Falls after deducting sorting and inspection expense from prevented losses. (Monthly · QMS, GL)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/quality.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "quality",
+    "kpi": "First pass yield",
+    "definition": "Units passing first inspection without rework ÷ units entering process × 100. Rises when more comparable batches pass the first inspection. (Daily · QMS, MES)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/quality.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "quality",
+    "kpi": "Customer complaint rate",
+    "definition": "Valid product complaints ÷ shipped units × 1,000,000. Guardrail. Customer complaints per shipped unit stay level or fall. (Monthly · CRM, QMS)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/quality.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "quality",
+    "kpi": "Process capability Cpk",
+    "definition": "Smaller distance from the mean to either specification limit ÷ three within-group standard deviations, for a stable process. Rises when a stable process stays closer to target within the same limits. (Daily · SPC, QMS)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/quality.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "quality",
+    "kpi": "Rework rate",
+    "definition": "Units sent to rework ÷ processed units × 100. Guardrail. Fewer scrapped parts must not create extra repair work. (Shift · MES, QMS)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/quality.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "sustainability",
+    "kpi": "Energy intensity",
+    "definition": "Total metered energy ÷ good equivalent output. Falls when the circuit draws fewer kWh at the same output and pressure. (Daily · EMS, MES)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/sustainability.md"
+  },
+  {
+    "industry": "Manufacturing",
+    "role": "sustainability",
+    "kpi": "Carbon intensity",
+    "definition": "Scope 1 and location-based Scope 2 CO2e ÷ good equivalent units. Falls if lower electricity consumption reduces emissions at the same grid factor and production mix. (Monthly · Emissions inventory, MES)",
+    "source": "https://thinkingforward.ai/manufacturing/kpis/sustainability.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "board",
+    "kpi": "EBITDA margin (pre-IFRS 16)",
+    "definition": "Operating profitability after front margin, back margin, store payroll and logistics.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/board.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "board",
+    "kpi": "Like-for-like (LFL) sales growth",
+    "definition": "Comparable store and digital sales growth excluding new store openings.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/board.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "board",
+    "kpi": "Return on capital employed (ROCE)",
+    "definition": "Operating profit relative to store assets and working capital tied in inventory.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/board.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cfo",
+    "kpi": "Gross margin after markdowns",
+    "definition": "Net front and back margin remaining after promotions, clearance and supplier rebates.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cfo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cfo",
+    "kpi": "Days inventory outstanding (DIO)",
+    "definition": "Weeks of stock cover tying up working capital across DCs and stores.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cfo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cfo",
+    "kpi": "Shrink & return write-offs (% of sales)",
+    "definition": "Combined margin leakage from theft, spoilage and unsaleable returns.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cfo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cmo",
+    "kpi": "Average order value (AOV) & conversion",
+    "definition": "Net basket value and session conversion net of expected returns.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cmo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cmo",
+    "kpi": "Search zero-result rate",
+    "definition": "Share of customer site searches returning no relevant products.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cmo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cmo",
+    "kpi": "Customer retention & CAC payback",
+    "definition": "Repeat purchase rate and months required to recover acquisition spend.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cmo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "cmo",
+    "kpi": "Net margin per digital session",
+    "definition": "(Order margin − return freight − write-offs) ÷ Sessions. +8% to +15% AOV & lower return rate ↑ (Weekly · OMS & Analytics)",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/cmo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "coo",
+    "kpi": "Out-of-stock (OOS) rate",
+    "definition": "Share of active SKUs unavailable on the shelf or online at point of demand.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/coo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "coo",
+    "kpi": "Store payroll (% of net sales)",
+    "definition": "Total store wages and agency shifts relative to store revenue.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/coo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "coo",
+    "kpi": "Cost per e-commerce order",
+    "definition": "Pick, pack, parcel freight and reverse-logistics cost per shipped order.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/coo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "coo",
+    "kpi": "SKU-store forecast error (WAPE)",
+    "definition": "Sum(|Actual − Forecast|) ÷ Sum(Actual). 20% to 50% WAPE reduction ↓ (Weekly · POS & ERP)",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/coo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "coo",
+    "kpi": "On-shelf availability (OOS)",
+    "definition": "Zero-stock store-SKU days ÷ Active store-SKU days. 30% to 50% OOS reduction ↓ (Daily · POS & WMS)",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/coo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "coo",
+    "kpi": "Sales per store labour hour",
+    "definition": "Net store sales ÷ Total paid store hours. +4% to +8% productivity lift ↑ (Weekly · POS & WFM)",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/coo.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "merchant",
+    "kpi": "Full-price sell-through (%)",
+    "definition": "Share of seasonal buy sold before first markdown event.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/merchant.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "merchant",
+    "kpi": "Promotional ROI & cannibalisation",
+    "definition": "Incremental gross margin dollars generated per promotional euro spent.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/merchant.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "merchant",
+    "kpi": "SKU time-to-site",
+    "definition": "Days from supplier file receipt to live, fully attributed product page.",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/merchant.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "merchant",
+    "kpi": "Markdown gross margin rate",
+    "definition": "(Markdown sales − COGS) ÷ Markdown sales. +400 to +800 bps vs. control stores ↑ (Weekly · POS & ERP)",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/merchant.md"
+  },
+  {
+    "industry": "Retail & E-Commerce",
+    "role": "merchant",
+    "kpi": "Buyer override value-add",
+    "definition": "Margin delta of manual overrides vs. model recommendation. Overrides <25% and net-positive (Weekly · Pricing UI)",
+    "source": "https://thinkingforward.ai/retail-ecommerce/kpis/merchant.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "board",
+    "kpi": "Return on tangible equity (RoTE)",
+    "definition": "Net return generated on shareholders’ tangible equity versus cost of capital.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/board.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "board",
+    "kpi": "Cost-to-income (C/I) ratio",
+    "definition": "Operating expenses as a share of net banking or underwriting income.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/board.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "board",
+    "kpi": "CET1 & capital adequacy ratio",
+    "definition": "Capital adequacy headroom under central-bank supervisory stress and RWA rules.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/board.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cco",
+    "kpi": "Time-to-yes (SME & corporate credit)",
+    "definition": "Days from complete borrower pack to credit committee decision.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cco.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cco",
+    "kpi": "AuM per advisor & suitability audit score",
+    "definition": "Managed assets per RM alongside suitability documentation completeness.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cco.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cfo",
+    "kpi": "Cost of Risk (bps) & IFRS 9 provisions",
+    "definition": "Annualised credit impairment charges as basis points of gross loans.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cfo",
+    "kpi": "Combined ratio (Loss + Expense)",
+    "definition": "Incurred claims plus operating expenses divided by earned premiums.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cfo",
+    "kpi": "IT Change-the-Bank vs. Run-the-Bank",
+    "definition": "Share of technology budget consumed by legacy maintenance versus growth.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "coo",
+    "kpi": "Straight-through processing (STP) rate",
+    "definition": "Share of KYC, credit or low-severity claims cleared without manual re-keying.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/coo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "coo",
+    "kpi": "Onboarding & claims turnaround",
+    "definition": "Elapsed business days from client submission to activation or settlement.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/coo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "coo",
+    "kpi": "Indemnity leakage & cycle time",
+    "definition": "Audited overpayment ÷ Total paid indemnity. 3–7% leakage cut; 40–60% faster cycle ↓ (Monthly · Policy/Claims Admin)",
+    "source": "https://thinkingforward.ai/financial-services/kpis/coo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "coo",
+    "kpi": "False-decline & fraud basis points",
+    "definition": "(Fraud losses + lost interchange) ÷ Card volume. 20% to 40% fewer false declines ↓ (Weekly · Card Auth)",
+    "source": "https://thinkingforward.ai/financial-services/kpis/coo.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cro",
+    "kpi": "True-positive SAR / fraud recall",
+    "definition": "Share of real financial crime or fraud events caught without degradation.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cro.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cro",
+    "kpi": "MRM validation turnaround",
+    "definition": "Weeks required to validate tiered Tier-1/2/3 models safely into production.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cro.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cro",
+    "kpi": "Disparate-impact & model drift",
+    "definition": "Stability (PSI) and fairness compliance across regulated credit and pricing cohorts.",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cro.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cro",
+    "kpi": "AML false-positive rate",
+    "definition": "Alerts closed without SAR ÷ Total alerts triaged. 35% to 50% false-positive cut at >=99.5% recall ↓ (Monthly · Actimize/SAS)",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cro.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cro",
+    "kpi": "Analyst active minutes per dossier",
+    "definition": "Active review minutes ÷ Completed L1/L2 cases. 40% to 60% reduction ↓ (Weekly · Case Manager)",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cro.md"
+  },
+  {
+    "industry": "Financial Services",
+    "role": "cro",
+    "kpi": "SME time-to-yes",
+    "definition": "Business days from complete pack to committee decision. 30% to 50% faster turnaround ↓ (Weekly · LOS)",
+    "source": "https://thinkingforward.ai/financial-services/kpis/cro.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "board",
+    "kpi": "Net operating margin (%)",
+    "definition": "Hospital operating surplus as a percentage of net patient service revenue.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/board.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "board",
+    "kpi": "Clinician & nurse turnover",
+    "definition": "Annual voluntary attrition across physicians and registered nurses.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/board.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cfo",
+    "kpi": "Claim denial rate & bad debt",
+    "definition": "Share of initial claims denied by payers and uncollected write-offs.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cfo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cfo",
+    "kpi": "DNFB & AR days",
+    "definition": "Discharged-not-final-billed lag and total accounts-receivable days.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cfo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cfo",
+    "kpi": "Agency nursing & supply cost/case",
+    "definition": "Contract labour spend and surgical implant cost per DRG.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cfo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cfo",
+    "kpi": "Coding-related denial rate",
+    "definition": "Coding denials ÷ Total initial claims submitted. 20% to 35% reduction ↓ (Monthly · Clearinghouse)",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cfo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cfo",
+    "kpi": "Discharged-not-final-billed (DNFB) days",
+    "definition": "Average days from discharge to clean claim drop. 25% to 40% reduction ↓ (Weekly · EHR Billing)",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cfo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cmo",
+    "kpi": "After-hours EHR charting time",
+    "definition": "Minutes clinicians spend completing notes outside scheduled clinic or shift hours.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cmo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cmo",
+    "kpi": "30-day readmission & safety indicators",
+    "definition": "Unplanned readmissions and clinical quality outcomes protected during flow changes.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cmo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "cmo",
+    "kpi": "EHR charting minutes per encounter",
+    "definition": "Active EHR documentation minutes ÷ Completed encounters. 30% to 50% reduction (13–16 min) ↓ (Monthly · EHR Audit Logs)",
+    "source": "https://thinkingforward.ai/healthcare/kpis/cmo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "coo",
+    "kpi": "OR prime-time utilisation (%)",
+    "definition": "Actual surgical wheel-in to wheel-out minutes divided by prime block capacity.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/coo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "coo",
+    "kpi": "Average length of stay (ALOS)",
+    "definition": "Mean inpatient stay relative to case-mix adjusted DRG benchmarks.",
+    "source": "https://thinkingforward.ai/healthcare/kpis/coo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "coo",
+    "kpi": "OR prime-time utilisation",
+    "definition": "Prime surgical hours used ÷ Prime block hours available. +5 to +10 percentage points ↑ (Weekly · Surgical EHR)",
+    "source": "https://thinkingforward.ai/healthcare/kpis/coo.md"
+  },
+  {
+    "industry": "Healthcare",
+    "role": "coo",
+    "kpi": "Agency & overtime nursing spend",
+    "definition": "Contract agency + overtime payroll ÷ Total nursing payroll. 15% to 30% agency spend reduction ↓ (Monthly · UKG / Payroll)",
+    "source": "https://thinkingforward.ai/healthcare/kpis/coo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "ceo",
+    "kpi": "Operating EBITDA & ROCE",
+    "definition": "Earnings protected from forced outages, imbalance swings and retail cost-to-serve.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/ceo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "ceo",
+    "kpi": "Regulatory SAIDI / reliability compliance",
+    "definition": "Meeting national regulator continuity benchmarks without punitive tariff clawbacks.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/ceo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "ceo",
+    "kpi": "Energy transition execution speed",
+    "definition": "Connecting renewable, BESS and EV load without multi-year engineering bottlenecks.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/ceo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "Imbalance settlement cost (€/MWh)",
+    "definition": "Realised day-ahead and intraday market penalty paid on forecast deviations.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "Emergency O&M & replacement power",
+    "definition": "Unbudgeted repair spend and peak-hour market purchases caused by forced stops.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "Recovered non-technical losses (NTL)",
+    "definition": "Verified incremental billed MWh recovered via targeted meter audits.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "Imbalance cost per MWh",
+    "definition": "Total TSO imbalance charges / generated MWh. 15–30% lower imbalance charges (Daily / Monthly)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "Normalised Forecast MAE",
+    "definition": "Mean absolute MW error / installed MW capacity. 10–25% tighter error vs legacy vendor feed (Daily)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "Cost-to-serve per customer",
+    "definition": "Total contact + back-office OpEx / active accounts. 30–50% reduction on automated intents (Monthly)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cfo",
+    "kpi": "NTL inspection hit rate",
+    "definition": "Confirmed loss cases / total field inspections. 2–3× improvement over baseline audits (Monthly)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cfo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cio",
+    "kpi": "NIS2 & IEC 62443 OT isolation",
+    "definition": "Zero direct write paths from AI/IT workloads into SCADA protection or DCS loops.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cio.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cio",
+    "kpi": "Data pipeline uptime & latency",
+    "definition": "Reliable 15-minute telemetry ingestion from PI historians, AMI head-ends and SAP IS-U.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cio.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "cio",
+    "kpi": "AI inference & cloud unit cost",
+    "definition": "Bounded cloud/token spend per resolved customer case or forecasted MWh.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/cio.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "coo",
+    "kpi": "Equivalent Forced Outage Rate (EFOR)",
+    "definition": "Share of generation capacity unavailable due to unplanned equipment failure.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/coo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "coo",
+    "kpi": "SAIDI & SAIFI continuity indices",
+    "definition": "Average interruption duration and frequency per connected customer.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/coo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "coo",
+    "kpi": "Field crew utilisation & first-time fix",
+    "definition": "Completed work orders per shift and avoidance of contractor overtime.",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/coo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "coo",
+    "kpi": "Alert lead time & false-alarm rate",
+    "definition": "Days from validated anomaly to scheduled intervention. 14–45 days lead time; <10% nuisance alerts (Weekly)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/coo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "coo",
+    "kpi": "SAIDI / SAIFI minutes",
+    "definition": "Total customer interruption minutes / total customers. 15–30% reduction on targeted feeders (Monthly / Quarterly)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/coo.md"
+  },
+  {
+    "industry": "Energy & Utilities",
+    "role": "coo",
+    "kpi": "Field first-time fix rate",
+    "definition": "Work orders resolved on first visit / total orders. +8–15% first-time fix lift (Weekly)",
+    "source": "https://thinkingforward.ai/energy-utilities/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "ceo",
+    "kpi": "Operating Ratio (OR) & EBITDA margin",
+    "definition": "Operating expenses as a percentage of freight revenue across transport and 3PL.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/ceo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "ceo",
+    "kpi": "Enterprise shipper retention & OTIF",
+    "definition": "On-time in-full service reliability driving contract renewals.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/ceo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "ceo",
+    "kpi": "Network asset utilisation",
+    "definition": "Revenue generated per tractor, container and square metre of DC space.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/ceo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Net freight gross margin (%)",
+    "definition": "Sell-rate minus buy-rate spread across spot and contract tenders.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Detention, demurrage & billing leakage",
+    "definition": "Avoidable D&D penalties and recovered carrier accessorial overcharges.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Invoice-to-cash DSO",
+    "definition": "Days from POD delivery to verified customer billing and collection.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Spot gross margin %",
+    "definition": "(Sell rate − Buy rate) / Sell rate. +1–3 pp net margin lift (Weekly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Detention & demurrage spend",
+    "definition": "Monthly D&D penalties / total loads. 20–35% reduction on high-risk lanes (Monthly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Straight-through invoice audit %",
+    "definition": "Auto-reconciled bills / total bills. 70–85% straight-through + 2–4% recovered (Monthly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cfo",
+    "kpi": "Customs declaration cycle time",
+    "definition": "Minutes from invoice receipt to filed entry. 60–80% faster clearance prep (Weekly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cfo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cio",
+    "kpi": "TMS / WMS / EDI integration stability",
+    "definition": "Real-time sync reliability across SAP TM, Manhattan, Blue Yonder or custom TMS.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cio.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cio",
+    "kpi": "Telemetry & document extraction accuracy",
+    "definition": "Verified straight-through accuracy on BOLs, customs invoices and ELD/AIS feeds.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cio.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "cio",
+    "kpi": "Cloud & solver unit cost",
+    "definition": "Compute and model cost per optimised route, quote or audited invoice.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/cio.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "Empty-mile ratio & truck cube fill",
+    "definition": "Share of fleet kilometres driven empty and average trailer payload utilisation.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "DC picks per paid labour hour",
+    "definition": "Warehouse fulfilment productivity across permanent and peak agency shifts.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "Fleet uptime & roadside VOR rate",
+    "definition": "Unplanned breakdowns per 100k km disrupting scheduled customer deliveries.",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "Empty-mile percentage",
+    "definition": "Empty km / total fleet km. 5–12% reduction on pilot corridors (Weekly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "Roadside VOR rate",
+    "definition": "Unplanned breakdowns / 100k km. 20–35% reduction on monitored units (Monthly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "Order lines per labour hour",
+    "definition": "Total picked lines / paid floor hours. +10–20% productivity lift (Weekly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Logistics & Supply Chain",
+    "role": "coo",
+    "kpi": "Gate-to-gate trailer dwell",
+    "definition": "Average minutes from gate-in to gate-out. 20–35% faster turnaround (Weekly)",
+    "source": "https://thinkingforward.ai/logistics-supply-chain/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "ceo",
+    "kpi": "Profit per Equity Partner (PEP)",
+    "definition": "Net distributable partnership profit protected as AI reshapes hourly vs value-based fees.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/ceo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "ceo",
+    "kpi": "Revenue per fee-earner & win rate",
+    "definition": "Commercial growth driven by faster high-conviction pitches and fixed-fee capacity.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/ceo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "ceo",
+    "kpi": "Strategic AI readiness (top-tier maturity)",
+    "definition": "Moving from ad-hoc individual tool use to governed, firm-wide commercial workflows.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/ceo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cfo",
+    "kpi": "Billing realization & OCG deduction %",
+    "definition": "Share of recorded WIP accepted and paid by client e-billing systems without write-downs.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cfo",
+    "kpi": "WIP + AR lock-up days",
+    "definition": "Total working-capital days tied up between delivering work and collecting cash.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cfo",
+    "kpi": "Net margin on fixed/alternative fees",
+    "definition": "Contribution margin after practitioner cost and per-seat/VPC AI infrastructure.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cfo",
+    "kpi": "OCG e-billing write-down %",
+    "definition": "Client billing deductions / gross billed fees. 30–50% reduction in avoidable cuts (Monthly)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cfo",
+    "kpi": "RFP turnaround & win rate",
+    "definition": "Won mandates / submitted proposals. +10–15% win rate; 50%+ faster draft (Quarterly)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cfo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cio",
+    "kpi": "Ethical-wall & privilege integrity",
+    "definition": "Zero cross-matter data leakage and contractual zero-retention model endpoints.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cio.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cio",
+    "kpi": "Verified citation compliance (100%)",
+    "definition": "Automated verification blocking ungrounded statutory, case-law or financial claims.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cio.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cio",
+    "kpi": "Shadow-AI displacement rate",
+    "definition": "Share of firm staff moved from unsanctioned consumer chatbots to governed workspaces.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cio.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cio",
+    "kpi": "Ethical-wall audit compliance",
+    "definition": "Cross-matter ACL leak tests passed. 100% pass rate (zero leakage) (Continuous)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cio.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "cio",
+    "kpi": "Governed AI adoption %",
+    "definition": "Fee-earners active on approved platform / total. 70%+ replacing shadow consumer tools (Monthly)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/cio.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "Fixed-fee engagement realization (%)",
+    "definition": "Billed fee divided by standard time value — reducing write-downs on capped mandates.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "Chargeable utilisation & bench drag",
+    "definition": "Percentage of available practitioner capacity deployed on revenue-generating client work.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "Senior review & rework hours",
+    "definition": "Partner/director hours spent fixing junior drafts versus advising clients.",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "Fixed-fee realization %",
+    "definition": "Fixed fee billed / standard time value. +5–10 pp margin lift on capped deals (Monthly)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "Citation accuracy rate",
+    "definition": "Verified citations / total generated references. 100% verified prior to client release (Per deliverable)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "Chargeable utilisation %",
+    "definition": "Chargeable hours / available capacity hours. +2–5 pp utilisation uplift (Monthly)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Professional Services",
+    "role": "coo",
+    "kpi": "GL population audit coverage",
+    "definition": "Automated tested entries / total GL lines. 100% population anomaly screening (Per engagement)",
+    "source": "https://thinkingforward.ai/professional-services/kpis/coo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "cfo",
+    "kpi": "Unresolved charge value",
+    "definition": "Sum of disputed amounts per billing period. Reconcile confirmed corrections with partner settlements.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/cfo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "cfo",
+    "kpi": "Reopened disputes",
+    "definition": "Reopened cases divided by closed disputes. Compare repeat contacts for matched dispute categories.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/cfo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "cfo",
+    "kpi": "Energy intensity",
+    "definition": "Metered kWh divided by delivered GB. Check like-for-like sites and invoices after approved work.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/cfo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "coo",
+    "kpi": "Minutes to identify the fault",
+    "definition": "Median minutes from first alarm to verified fault. Compare with resolved incidents and count missed priority sites.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "coo",
+    "kpi": "Repeat visits per repair",
+    "definition": "Return visits divided by repairs. Reconcile visit IDs with closed jobs by equipment type.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "coo",
+    "kpi": "Order recovery time",
+    "definition": "Median hours from blockage to recovery. Check elapsed time and repeat failures for the same product.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "coo",
+    "kpi": "Failed installation rate",
+    "definition": "Failed visits divided by scheduled visits. Match cancellations to access records and count false blocks.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "cto",
+    "kpi": "Order recovery time",
+    "definition": "Median hours from blockage to recovery. Check elapsed time and repeat failures for the same product.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/cto.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "cto",
+    "kpi": "Transfer rate",
+    "definition": "Transferred contacts divided by all contacts. Audit incorrect routing by language and product.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/cto.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "cto",
+    "kpi": "Forecast error",
+    "definition": "Absolute load error divided by observed nonzero load. Backtest against later busy hours and the current planning rule.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/cto.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "risk",
+    "kpi": "Minutes to identify the fault",
+    "definition": "Median minutes from first alarm to verified fault. Compare with resolved incidents and count missed priority sites.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/risk.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "risk",
+    "kpi": "Reopened disputes",
+    "definition": "Reopened cases divided by closed disputes. Compare repeat contacts for matched dispute categories.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/risk.md"
+  },
+  {
+    "industry": "Telecommunications",
+    "role": "risk",
+    "kpi": "Review minutes per claim",
+    "definition": "Total review minutes divided by claims. Recompute sampled windows against approved service records.",
+    "source": "https://thinkingforward.ai/telecommunications/kpis/risk.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "cfo",
+    "kpi": "Reopened defects",
+    "definition": "Reopened defects divided by completed items. Inspect merged candidates and sample incorrectly grouped defects.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/cfo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "cfo",
+    "kpi": "Missing handover files",
+    "definition": "Required files without a valid revision divided by required files. Check document status against signed handover sheets.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/cfo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "cfo",
+    "kpi": "Allocation corrections",
+    "definition": "Corrected lines divided by reviewed lines. Tie changes to approved allocations and ledger reversals.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/cfo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "coo",
+    "kpi": "Review time per variation",
+    "definition": "Median working hours to a documented recommendation. Reprice a sample against signed rates and count missed revisions.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "coo",
+    "kpi": "Overdue RFIs",
+    "definition": "Open requests past due divided by open requests. Check assignment accuracy and overdue counts by work package.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "coo",
+    "kpi": "Unresolved exclusions",
+    "definition": "Unresolved exclusions divided by scope lines. Compare with the buyer’s signed comparison sheet.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "coo",
+    "kpi": "Duplicate claim value",
+    "definition": "Sum of confirmed overlapping amounts. Trace reviewed lines to prior certificates and final adjustments.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "cto",
+    "kpi": "Unresolved exclusions",
+    "definition": "Unresolved exclusions divided by scope lines. Compare with the buyer’s signed comparison sheet.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/cto.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "cto",
+    "kpi": "Rent roll discrepancies",
+    "definition": "Confirmed differences per reviewed lease. Reconcile each change with signed amendments and accepted entries.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/cto.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "cto",
+    "kpi": "Repeat work orders",
+    "definition": "Repeat jobs per asset and issue. Compare closed orders with repeat visits and missed urgent tickets.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/cto.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "risk",
+    "kpi": "Review time per variation",
+    "definition": "Median working hours to a documented recommendation. Reprice a sample against signed rates and count missed revisions.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/risk.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "risk",
+    "kpi": "Missing handover files",
+    "definition": "Required files without a valid revision divided by required files. Check document status against signed handover sheets.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/risk.md"
+  },
+  {
+    "industry": "Real Estate & Construction",
+    "role": "risk",
+    "kpi": "Missed review deadlines",
+    "definition": "Late reviews divided by due reviews. Compare reminders with owner-verified deadlines.",
+    "source": "https://thinkingforward.ai/real-estate-construction/kpis/risk.md"
+  }
+]

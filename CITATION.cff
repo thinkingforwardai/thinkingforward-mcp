@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Thinking Forward MCP"
+type: software
+message: "Please cite this repository and the upstream sources you use."
+authors:
+  - family-names: Polec
+    given-names: Jakub
+    website: https://jakubpolec.com/
+  - name: Thinking Forward
+    website: https://thinkingforward.ai/
+url: https://github.com/thinkingforwardai/thinkingforward-mcp
+license: MIT
+version: "1.0"
+date-released: 2026-12-23
