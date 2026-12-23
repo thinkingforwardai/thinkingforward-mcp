@@ -17,7 +17,8 @@ def workflow(key):
 
 
 def summary(row):
-    return {k: row[k] for k in ("id", "name", "industry", "owner", "kpi", "url", "evidence")}
+    return {"evidence": "Editorial scenario only", "url": row["source_url"], **{k: row[k] for k in ("id", "name", "industry", "owner", "kpi", "source_url", "author", "publisher",
+            "framework", "version", "author_url", "citation")}}
 
 
 @SERVER.tool()
@@ -41,10 +42,10 @@ def get_industry_kpis(industry: str, role: str = "") -> list[dict]:
 
 @SERVER.tool()
 def get_ai_implementation_plan(workflow_id: str) -> dict:
-    """Return a proposed first test including the owner and validation steps."""
+    """Return prerequisites and the link to the full implementation and validation guide."""
     r = workflow(workflow_id)
     return {**summary(r), **{k: r[k] for k in
-            ("problem", "solution", "firstStep", "requiredData", "safeguards", "validation", "calculator")}}
+            ("problem", "solution", "requiredData", "safeguards")}}
 
 
 @SERVER.tool()
@@ -62,7 +63,7 @@ def get_ai_value_index(workflow_id: str, data_readiness: int | None = None) -> d
         adjusted = 4 - raw if key in ("Implementation complexity", "Regulatory risk") else raw
         parts[key] = (adjusted - 1) * weight / 2
     return {**summary(r), "published": r["index"], "scenario": sum(parts.values()),
-            "ratings": ratings, "points": parts, "method": r["methodology"]}
+            "ratings": ratings, "points": parts, "method": METHOD["source_url"]}
 
 
 @SERVER.tool()

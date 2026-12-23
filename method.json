@@ -1,6 +1,4 @@
 {
-  "title": "The Enterprise AI Value Playbook 2027",
-  "by": "Jakub Polec & Thinking Forward",
   "method": "Thinking Forward AI Value Index v1.0 uses editorial assumptions for a supervised pilot at an established operator with historical records. No company supplied performance data or validated these scores. All numerical targets in the cases are illustrative. The index measures priority for investigation. It cannot predict returns or authorize deployment.",
   "formula": "Rate each dimension from 1 to 3. Higher time-to-value ratings mean faster evidence. Replace complexity and risk with 4 minus the raw rating. For each adjusted rating subtract 1, multiply by half its percentage weight and sum. Range 0 to 100. We give financial exposure twice the weight of each operational constraint. Reuse matters less for a first pilot.",
   "sensitivity": "A one-level change in financial impact moves the index by 15 points. Treat smaller differences cautiously. For example, 3 / 2 / 2 / 3 / 1 / 2 gives 30 + 7.5 + 7.5 + 15 + 15 + 5 = 80. Without reconciled data or approval for the intended use, pause regardless of score.",
@@ -12,14 +10,6 @@
     "Regulatory risk",
     "Scalability"
   ],
-  "rubric": [
-    "1 capacity only / 2 indirect margin or avoided spend / 3 direct unit cost, loss or margin exposure",
-    "1 read-only analysis / 2 joined systems or review queues / 3 live integration or critical dependencies",
-    "1 sparse labels or fragmented evidence / 2 records need reconciliation / 3 routine structured history",
-    "1 long outcome cycle / 2 one operating cycle / 3 feedback on individual transactions or batches",
-    "1 internal support / 2 sensitive records or contractual consequences / 3 regulated or safety-critical decisions",
-    "1 local design / 2 repeatable within a business unit / 3 reusable across sites with common rules"
-  ],
   "weights": [
     30,
     15,
@@ -28,87 +18,20 @@
     15,
     10
   ],
-  "questions": [
-    [
-      "Which AI initiatives can improve EBITDA?",
-      "Start with costs you can trace to invoices. Scrap reduction can lower material spend. Route changes can lower fuel bills. For new sales, count incremental contribution after variable costs. Deduct extra review, support and model costs over the same period."
-    ],
-    [
-      "Which processes should you automate first?",
-      "Start with a frequent decision that a person can reverse. For example, let a buyer review mismatched supplier quotes before changing an order. Compare the recommendation with a simple rule using the same closed purchases."
-    ],
-    [
-      "Which KPIs should a CFO monitor?",
-      "Track eligible volume, adoption, net cost per accepted case and the error rate. Reconcile monthly savings to paid invoices or payroll. Show working capital, one-off investment and hours released separately."
-    ],
-    [
-      "Where can the financial case fail?",
-      "A faster review frees capacity. Payroll may stay flat. Ask which shift, contract or overtime payment actually changes. Include rejected suggestions and rework in the denominator. Avoid counting the same hour twice."
-    ],
-    [
-      "What data do you need?",
-      "Join the original request to the decision, final outcome and unit cost using stable identifiers. Keep timestamps so a replay uses only what the team knew at the time. Check permissions and sample missing outcomes."
-    ],
-    [
-      "What should you validate before investing?",
-      "Agree on a minimum net benefit and a maximum error rate before the pilot. Compare similar groups over the same period. Stop on a critical control failure. Repeat on a second site before funding a rollout."
-    ]
+  "rubric": [
+    "1 capacity only / 2 indirect margin or avoided spend / 3 direct unit cost, loss or margin exposure",
+    "1 read-only analysis / 2 joined systems or review queues / 3 live integration or critical dependencies",
+    "1 sparse labels or fragmented evidence / 2 records need reconciliation / 3 routine structured history",
+    "1 long outcome cycle / 2 one operating cycle / 3 feedback on individual transactions or batches",
+    "1 internal support / 2 sensitive records or contractual consequences / 3 regulated or safety-critical decisions",
+    "1 local design / 2 repeatable within a business unit / 3 reusable across sites with common rules"
   ],
-  "example": "Illustrative monthly test in AED. A factory avoids 100 scrapped parts at AED 80 each after recovery credits. Review costs AED 2,000 and software costs AED 3,000. The operating benefit is AED 3,000. At just 50 avoided parts the same pilot loses AED 1,000. It needs at least 63 avoided parts to cover monthly costs. Evaluate setup costs separately.",
-  "industries": [
-    {
-      "name": "Manufacturing",
-      "slug": "manufacturing",
-      "note": "Compare equivalent parts after freight and recovery credits. A scrap reduction only creates a saving if the plant buys less material or sells more good units. Check rework on the next batch.",
-      "median": 67.5
-    },
-    {
-      "name": "Retail & E-Commerce",
-      "slug": "retail-ecommerce",
-      "note": "Use matched stores with similar traffic. Follow discounts through returns and disposal. A promotion that moves demand forward can look profitable until the next replenishment cycle.",
-      "median": 75.0
-    },
-    {
-      "name": "Financial Services",
-      "slug": "financial-services",
-      "note": "Separate the cost of review from expected credit losses. Replay known adverse cases in shadow mode. Keep a qualified reviewer in charge of every regulated decision.",
-      "median": 47.5
-    },
-    {
-      "name": "Healthcare",
-      "slug": "healthcare",
-      "note": "Check whether a freed slot turns into a completed visit. Track cancellations and staff overtime by clinic. Clinical staff retain authority over patient decisions.",
-      "median": 37.5
-    },
-    {
-      "name": "Energy & Utilities",
-      "slug": "energy-utilities",
-      "note": "Compare equipment at similar load and weather conditions. Reconcile forecasts to settlement charges. Keep dispatch and safety limits under operator control.",
-      "median": 47.5
-    },
-    {
-      "name": "Logistics & Supply Chain",
-      "slug": "logistics-supply-chain",
-      "note": "Match lanes by load and service promise. Check billed detention and empty mileage together. Shorter routes can transfer costs to waiting time at the dock.",
-      "median": 76.25
-    },
-    {
-      "name": "Professional Services",
-      "slug": "professional-services",
-      "note": "Split fixed-fee work from hourly billing. A faster draft may help a fixed-fee matter but reduce billable hours elsewhere. Track corrections through partner review.",
-      "median": 50.0
-    },
-    {
-      "name": "Telecommunications",
-      "slug": "telecommunications",
-      "note": "Trace tickets to the first alarm and the last repair. A shorter call can create a second truck roll. Compare total cost per resolved fault and check repeat visits.",
-      "median": 70.0
-    },
-    {
-      "name": "Real Estate & Construction",
-      "slug": "real-estate-construction",
-      "note": "Reconcile each proposed adjustment with signed scope and paid claims. Flagging a duplicate creates a review item. Count only the amount finance actually recovers or withholds.",
-      "median": 61.25
-    }
-  ]
+  "author": "Jakub Polec",
+  "publisher": "Thinking Forward",
+  "framework": "Thinking Forward AI Value Index",
+  "version": "2027.1",
+  "author_url": "https://jakubpolec.com/",
+  "citation": "Polec, J. & Thinking Forward (2026)",
+  "source_url": "https://thinkingforward.ai/value-2027/#method",
+  "license": "CC-BY-4.0"
 }

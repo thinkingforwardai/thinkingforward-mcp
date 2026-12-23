@@ -997,182 +997,182 @@
     "industry": "Telecommunications",
     "role": "cfo",
     "kpi": "Unresolved charge value",
-    "definition": "Sum of disputed amounts per billing period. Reconcile confirmed corrections with partner settlements.",
+    "definition": "Sum of disputed amounts per billing period.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/cfo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "cfo",
     "kpi": "Reopened disputes",
-    "definition": "Reopened cases divided by closed disputes. Compare repeat contacts for matched dispute categories.",
+    "definition": "Reopened cases divided by closed disputes.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/cfo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "cfo",
     "kpi": "Energy intensity",
-    "definition": "Metered kWh divided by delivered GB. Check like-for-like sites and invoices after approved work.",
+    "definition": "Metered kWh divided by delivered GB.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/cfo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "coo",
     "kpi": "Minutes to identify the fault",
-    "definition": "Median minutes from first alarm to verified fault. Compare with resolved incidents and count missed priority sites.",
+    "definition": "Median minutes from first alarm to verified fault.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "coo",
     "kpi": "Repeat visits per repair",
-    "definition": "Return visits divided by repairs. Reconcile visit IDs with closed jobs by equipment type.",
+    "definition": "Return visits divided by repairs.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "coo",
     "kpi": "Order recovery time",
-    "definition": "Median hours from blockage to recovery. Check elapsed time and repeat failures for the same product.",
+    "definition": "Median hours from blockage to recovery.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "coo",
     "kpi": "Failed installation rate",
-    "definition": "Failed visits divided by scheduled visits. Match cancellations to access records and count false blocks.",
+    "definition": "Failed visits divided by scheduled visits.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/coo.md"
   },
   {
     "industry": "Telecommunications",
     "role": "cto",
     "kpi": "Order recovery time",
-    "definition": "Median hours from blockage to recovery. Check elapsed time and repeat failures for the same product.",
+    "definition": "Median hours from blockage to recovery.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/cto.md"
   },
   {
     "industry": "Telecommunications",
     "role": "cto",
     "kpi": "Transfer rate",
-    "definition": "Transferred contacts divided by all contacts. Audit incorrect routing by language and product.",
+    "definition": "Transferred contacts divided by all contacts.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/cto.md"
   },
   {
     "industry": "Telecommunications",
     "role": "cto",
     "kpi": "Forecast error",
-    "definition": "Absolute load error divided by observed nonzero load. Backtest against later busy hours and the current planning rule.",
+    "definition": "Absolute load error divided by observed nonzero load.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/cto.md"
   },
   {
     "industry": "Telecommunications",
     "role": "risk",
     "kpi": "Minutes to identify the fault",
-    "definition": "Median minutes from first alarm to verified fault. Compare with resolved incidents and count missed priority sites.",
+    "definition": "Median minutes from first alarm to verified fault.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/risk.md"
   },
   {
     "industry": "Telecommunications",
     "role": "risk",
     "kpi": "Reopened disputes",
-    "definition": "Reopened cases divided by closed disputes. Compare repeat contacts for matched dispute categories.",
+    "definition": "Reopened cases divided by closed disputes.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/risk.md"
   },
   {
     "industry": "Telecommunications",
     "role": "risk",
     "kpi": "Review minutes per claim",
-    "definition": "Total review minutes divided by claims. Recompute sampled windows against approved service records.",
+    "definition": "Total review minutes divided by claims.",
     "source": "https://thinkingforward.ai/telecommunications/kpis/risk.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "cfo",
     "kpi": "Reopened defects",
-    "definition": "Reopened defects divided by completed items. Inspect merged candidates and sample incorrectly grouped defects.",
+    "definition": "Reopened defects divided by completed items.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/cfo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "cfo",
     "kpi": "Missing handover files",
-    "definition": "Required files without a valid revision divided by required files. Check document status against signed handover sheets.",
+    "definition": "Required files without a valid revision divided by required files.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/cfo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "cfo",
     "kpi": "Allocation corrections",
-    "definition": "Corrected lines divided by reviewed lines. Tie changes to approved allocations and ledger reversals.",
+    "definition": "Corrected lines divided by reviewed lines.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/cfo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "coo",
     "kpi": "Review time per variation",
-    "definition": "Median working hours to a documented recommendation. Reprice a sample against signed rates and count missed revisions.",
+    "definition": "Median working hours to a documented recommendation.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "coo",
     "kpi": "Overdue RFIs",
-    "definition": "Open requests past due divided by open requests. Check assignment accuracy and overdue counts by work package.",
+    "definition": "Open requests past due divided by open requests.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "coo",
     "kpi": "Unresolved exclusions",
-    "definition": "Unresolved exclusions divided by scope lines. Compare with the buyer’s signed comparison sheet.",
+    "definition": "Unresolved exclusions divided by scope lines.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "coo",
     "kpi": "Duplicate claim value",
-    "definition": "Sum of confirmed overlapping amounts. Trace reviewed lines to prior certificates and final adjustments.",
+    "definition": "Sum of confirmed overlapping amounts.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/coo.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "cto",
     "kpi": "Unresolved exclusions",
-    "definition": "Unresolved exclusions divided by scope lines. Compare with the buyer’s signed comparison sheet.",
+    "definition": "Unresolved exclusions divided by scope lines.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/cto.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "cto",
     "kpi": "Rent roll discrepancies",
-    "definition": "Confirmed differences per reviewed lease. Reconcile each change with signed amendments and accepted entries.",
+    "definition": "Confirmed differences per reviewed lease.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/cto.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "cto",
     "kpi": "Repeat work orders",
-    "definition": "Repeat jobs per asset and issue. Compare closed orders with repeat visits and missed urgent tickets.",
+    "definition": "Repeat jobs per asset and issue.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/cto.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "risk",
     "kpi": "Review time per variation",
-    "definition": "Median working hours to a documented recommendation. Reprice a sample against signed rates and count missed revisions.",
+    "definition": "Median working hours to a documented recommendation.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/risk.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "risk",
     "kpi": "Missing handover files",
-    "definition": "Required files without a valid revision divided by required files. Check document status against signed handover sheets.",
+    "definition": "Required files without a valid revision divided by required files.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/risk.md"
   },
   {
     "industry": "Real Estate & Construction",
     "role": "risk",
     "kpi": "Missed review deadlines",
-    "definition": "Late reviews divided by due reviews. Compare reminders with owner-verified deadlines.",
+    "definition": "Late reviews divided by due reviews.",
     "source": "https://thinkingforward.ai/real-estate-construction/kpis/risk.md"
   }
 ]

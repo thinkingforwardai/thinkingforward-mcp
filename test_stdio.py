@@ -9,6 +9,7 @@ from server import CASES, get_ai_value_index
 async def run():
     assert len(CASES) == 90
     for key in CASES:
+        assert not {"firstStep", "validation"}.intersection(CASES[key])
         result = get_ai_value_index(key)
         assert result["scenario"] == result["published"]
     args = StdioServerParameters(command=sys.executable, args=[str(Path(__file__).with_name("server.py"))])
@@ -19,7 +20,7 @@ async def run():
             for name, params, expected in [
                 ("search_ai_use_cases", {"query":"scrap"}, "manufacturing/quality"),
                 ("get_industry_kpis", {"industry":"Manufacturing","role":"cfo"}, "Gross margin"),
-                ("get_ai_implementation_plan", {"workflow_id":"manufacturing/quality"}, "firstStep"),
+                ("get_ai_implementation_plan", {"workflow_id":"manufacturing/quality"}, "source_url"),
                 ("get_ai_value_index", {"workflow_id":"manufacturing/energy","data_readiness":2}, "72.5"),
                 ("compare_ai_opportunities", {"workflow_ids":["manufacturing/quality","manufacturing/energy"]}, "scenario"),
             ]:
